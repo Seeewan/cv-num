@@ -12,7 +12,6 @@
     <link rel="stylesheet" href="stylesheets/fontawesome.min.css">
     <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet">
 
-    <!-- Ajouts : cartes projets cliquables + images uniformisées -->
     <style>
         .project-clickable { cursor: pointer; }
         .project-clickable:hover { transform: translateY(-2px); transition: 0.15s; }
@@ -33,6 +32,9 @@
                 <a class="nav-link text-white" href="#aboutUs">À propos</a>
             </li>
             <li class="nav-item">
+                <a class="nav-link text-white" href="#experience">Expérience professionnelle</a>
+            </li>
+            <li class="nav-item">
                 <a class="nav-link text-white" href="#portfolio">Projets</a>
             </li>
             <li class="nav-item">
@@ -49,7 +51,17 @@
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-6 text-center mx-auto my-auto">
-                    <img src="images/photo.png" class="rounded-circle mx-auto d-block pb-50" alt="..." width="300">
+                    <div class="hero-mark mx-auto" aria-hidden="true">
+                        <span class="hero-mark-orbit hero-mark-orbit-one"></span>
+                        <span class="hero-mark-orbit hero-mark-orbit-two"></span>
+                        <span class="hero-mark-dot"></span>
+                        <div class="hero-mark-core">
+                            <span class="hero-mark-kicker">PORTFOLIO</span>
+                            <span class="hero-mark-initials">SH</span>
+                            <span class="hero-mark-code">&lt;dev /&gt;</span>
+                        </div>
+                    </div>
+                    <p class="hero-mark-caption text-white-50 mb-0">Java · Web · Mobile</p>
                 </div>
                 <div class="col-lg-6 text-center mx-auto my-auto">
                     <h1 class="text-white" id="homeTitle">Sewan Hamida</h1>
@@ -58,7 +70,10 @@
                     <a href="https://www.linkedin.com/in/sewan-hamida-32719333b/" target="_blank">
                         <i class="fab fa-linkedin text-white social-icon"></i>
                     </a>
-                    <a href="#contact"><i class="fas fa-envelope text-white social-icon"></i></a>
+                    <a href="https://github.com/Seeewan" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub de Sewan Hamida">
+                        <i class="fab fa-github text-white social-icon"></i>
+                    </a>
+                    <a href="mailto:sewan.hamida2004@gmail.com" aria-label="Envoyer un email à Sewan Hamida"><i class="fas fa-envelope text-white social-icon"></i></a>
                 </div>
             </div>
         </div>
@@ -84,14 +99,13 @@
     <div class="container">
         <br>
 
-        <!-- -------- START Features w/ icons and text on left & gradient title and text on right -------- -->
         <div class="container">
             <div class="row">
                 <div class="col-lg-6 text-justify">
                     <h3 class="text-gradient text-info mb-0 mt-2">À propos de moi</h3>
                     <h3></h3>
                     <p>Étudiant en BUT Informatique, passionné par le développement web et les nouvelles technologies. Je cherche des projets concrets pour apprendre, construire et progresser.</p>
-                    <a href="images/cv-sewan.pdf" class="text-info icon-move-right">Télécharger mon CV
+                    <a href="images/cv-sewan.pdf" class="text-info icon-move-right" download="CV-Sewan-Hamida.pdf">Télécharger mon CV
                         <i class="fas fa-arrow-right text-sm ms-1"></i>
                     </a>
                 </div>
@@ -145,6 +159,7 @@
                                     </div>
                                 </div>
                             </div>
+                            <p class="small mt-3 mb-0">Autres technologies et outils : C++, Android, Git/GitLab, Maven et Bash.</p>
                         </div>
                     </div>
 
@@ -168,13 +183,12 @@
                             </div>
                         </div>
                     </div>
-                </div> <!-- /col -->
-            </div> <!-- /row -->
+                </div>
+            </div>
         </div>
-        <!-- -------- END Features -------- -->
     </div>
 
-    <div class="container mt-6">
+    <div class="container mt-6" id="experience">
         <div class="row">
             <div class="col-lg-6">
                 <h3 class="text-gradient text-info mt-2">Expérience professionnelle</h3>
@@ -182,10 +196,21 @@
                 <ul class="timeline">
 
                     <li class="timeline-item mb-5">
+                        <div class="company-icon"><i class="fas fa-globe-europe fa-3x" aria-hidden="true"></i></div>
+                        <h5 class="fw-bold">Stagiaire développeur — Trondheim, Norvège</h5>
+                        <p class="mb-2 fw-bold">Avril — juillet 2026</p>
+                        <ul>
+                            <li>Développement applicatif en C++ et Java, programmation orientée objet</li>
+                            <li>Travail avec des données et des requêtes SQL</li>
+                            <li>Communication en anglais dans un cadre professionnel</li>
+                        </ul>
+                    </li>
+
+                    <li class="timeline-item mb-5">
                         <div class="company-icon">
                             <img src="images/castorama.png" alt="Castorama" class="img-fluid">
                         </div>
-                        <h5 class="fw-bold">Conseiller de vente — Castorama</h5>
+                        <h5 class="fw-bold">Conseiller de vente — Castorama Bondues</h5>
                         <p class="mb-2 fw-bold">2023 — Aujourd’hui</p>
                         <p class="mb-2">Contrat étudiant le week-end</p>
                         <ul>
@@ -248,7 +273,7 @@
                                 <img src="images/iut.png" alt="IUT" class="img-fluid">
                             </div>
                             <h5 class="fw-bold text-white">BUT Informatique</h5>
-                            <p class="mb-2 fw-bold text-white">2024 — Aujourd’hui</p>
+                            <p class="mb-2 fw-bold text-white">Septembre 2024 — Aujourd’hui</p>
                             <div class="text-white">
                                 <ul class="text-white">
                                     <li>Programmation orientée objet (Java)</li>
@@ -289,28 +314,40 @@
             </svg>
         </div>
     </div>
+
+    <div class="container pb-5">
+        <div class="row">
+            <div class="col-lg-6">
+                <h3 class="text-gradient text-info mt-2">Langues</h3>
+                <p>Français (langue maternelle) · Anglais (C2) · Espagnol (B2)</p>
+            </div>
+            <div class="col-lg-6">
+                <h3 class="text-gradient text-info mt-2">Centres d’intérêt</h3>
+                <p>Développement mobile (Swift, SwiftUI, React Native) · Basket · Football · Musculation</p>
+            </div>
+        </div>
+    </div>
 </section>
 
 <section class="section" id="portfolio">
     <div class="container">
         <h1 class="text-center">Projets</h1>
 
-        <!-- ✅ Centrage des 2 cartes -->
         <div class="row justify-content-center" style="padding-bottom: 60px">
 
             <div class="col-md-4 mb-4">
-                <div class="card project-card h-100 project-clickable"
+                <div class="card project-card h-100 project-clickable" role="button" tabindex="0" aria-label="Afficher le projet Rule the Labyrinth"
                      data-bs-toggle="modal"
                      data-bs-target="#projectModal"
-                     data-title="Labyrinthe"
+                     data-title="Rule the Labyrinth"
                      data-img="images/image.png"
-                     data-desc="Conception et implémentation d’un jeu de labyrinthe avec génération automatique et résolution. Projet axé sur l’algorithmique, la structuration du code et la collaboration en équipe."
+                     data-desc="Jeu développé en Java et JavaFX, avec architecture MVC et Maven. Travail en équipe agile sur la qualité et la maintenabilité du code, ainsi que sur des contraintes algorithmiques de chemins, visibilité et distance minimale."
                      data-code="https://github.com/Seeewan/SAE3.02">
                     <img class="card-img-top" src="images/image.png" alt="Labyrinthe">
                     <div class="card-body">
-                        <h5 class="card-title">Labyrinthe</h5>
+                        <h5 class="card-title">Rule the Labyrinth</h5>
                         <p class="card-text">Conception et implémentation d’un jeu de labyrinthe avec génération automatique et résolution.
-                            Projet axé sur l’algorithmique, la structuration du code et la collaboration en équipe.</p>
+                            Projet réalisé en Java/JavaFX avec architecture MVC et Maven, dans une équipe agile.</p>
                         <div class="d-flex gap-2">
                             <a class="btn btn-sm btn-outline-dark"
                                href="https://github.com/Seeewan/SAE3.02"
@@ -322,20 +359,19 @@
             </div>
 
             <div class="col-md-4 mb-4">
-                <div class="card project-card h-100 project-clickable"
+                <div class="card project-card h-100 project-clickable" role="button" tabindex="0" aria-label="Afficher le projet Throwback"
                      data-bs-toggle="modal"
                      data-bs-target="#projectModal"
-                     data-title="Math et Donjons"
-                     data-img="images/math.png"
-                     data-desc="Développement d’un jeu textuel où le joueur doit résoudre des calculs pour attaquer des monstres et progresser. Travail sur l’algorithmique, les conditions, les boucles et la conception d’un gameplay simple en équipe."
+                     data-title="Throwback"
+                     data-img="images/throwback.svg"
+                     data-desc="Application mobile iOS en cours de développement avec Swift. Elle fait ressurgir les photos et vidéos prises à la même période les années précédentes et permet de les trier par glissement."
                      data-code="#">
-                    <img class="card-img-top" src="images/math.png" alt="Math et Donjons">
+                    <img class="card-img-top" src="images/throwback.svg" alt="Aperçu de l’interface de l’application Throwback">
                     <div class="card-body">
-                        <h5 class="card-title">Math et Donjons</h5>
-                        <p class="card-text">Développement d’un jeu textuel où le joueur doit résoudre des calculs pour attaquer des monstres et progresser.
-                            Travail sur l’algorithmique, les conditions, les boucles et la conception d’un gameplay simple en équipe.</p>
+                        <h5 class="card-title">Throwback</h5>
+                        <p class="card-text">Application iOS en Swift pour redécouvrir et trier ses photos et vidéos des mêmes périodes des années précédentes.</p>
                         <div class="d-flex gap-2">
-                            <a class="btn btn-sm btn-outline-dark" href="https://github.com/Seeewan/SAE3.02" target="_blank" rel="noopener" onclick="event.stopPropagation();">voir le code</a>
+                            <span class="badge bg-gradient-info">En cours de développement</span>
                         </div>
                     </div>
                 </div>
@@ -356,14 +392,22 @@
                             <div class="card-body">
                                 <div class="d-flex flex-column flex-md-row justify-content-center gap-3">
                                     <a class="btn bg-gradient-info text-white"
-                                       href="mailto:sewan.hamida2004@gmail.com">
+                                       href="mailto:sewan.hamida2004@gmail.com?subject=Prise%20de%20contact%20depuis%20votre%20CV">
                                         <i class="fas fa-envelope me-2"></i>Email
+                                    </a>
+
+                                    <a class="btn btn-outline-dark" href="tel:+33753196967">
+                                        <i class="fas fa-phone me-2"></i>07 53 19 69 67
                                     </a>
 
                                     <a class="btn btn-outline-dark"
                                        href="https://www.linkedin.com/in/sewan-hamida-32719333b/"
                                        target="_blank" rel="noopener">
                                         <i class="fab fa-linkedin me-2"></i>LinkedIn
+                                    </a>
+
+                                    <a class="btn btn-outline-dark" href="https://github.com/Seeewan" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-github me-2"></i>GitHub
                                     </a>
                                 </div>
                             </div>
@@ -375,7 +419,6 @@
     <small>© 2026</small>
 </footer>
 
-<!-- Modal projet (affichage en grand) -->
 <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered">
         <div class="modal-content">
@@ -434,6 +477,12 @@
                 codeBtn.style.display = (code && code !== '#') ? '' : 'none';
 
                 var note = document.getElementById('projectModalNote');
+            });
+            card.addEventListener('keydown', function(event) {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    card.click();
+                }
             });
         });
     });

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Throwback</title>
+  <desc id="desc">Maquette d’une application mobile de souvenirs photo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#185b78"/>
+      <stop offset="1" stop-color="#54c4d2"/>
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f2bd78"/>
+      <stop offset="1" stop-color="#c56d64"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="24" fill="url(#bg)"/>
+  <circle cx="600" cy="80" r="100" fill="#fff" opacity=".08"/>
+  <g transform="translate(270 20)">
+    <rect x="0" y="0" width="180" height="380" rx="30" fill="#17232b"/>
+    <rect x="8" y="8" width="164" height="364" rx="24" fill="#f8f6f1"/>
+    <rect x="68" y="15" width="44" height="8" rx="4" fill="#17232b"/>
+    <text x="90" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#21333a">Throwback</text>
+    <text x="90" y="83" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#68777b">Un souvenir de cette semaine</text>
+    <rect x="24" y="100" width="132" height="175" rx="14" fill="url(#photo)"/>
+    <circle cx="120" cy="140" r="19" fill="#f5d485" opacity=".9"/>
+    <path d="M24 226 70 174l26 28 22-20 38 40v39H24z" fill="#476a64"/>
+    <path d="M24 245 68 208l32 32 19-16 37 31v20H24z" fill="#294d4c"/>
+    <text x="90" y="296" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#68777b">Il y a un an aujourd’hui</text>
+    <circle cx="55" cy="332" r="18" fill="#f1d9d4"/>
+    <circle cx="125" cy="332" r="18" fill="#d7eee7"/>
+    <path d="M48 332h14m-7-7v14" stroke="#b45b58" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="m119 332 5 5 9-11" fill="none" stroke="#387769" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="360" y="405" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#fff" opacity=".88">Retrouver · Redécouvrir · Trier</text>
+</svg>
