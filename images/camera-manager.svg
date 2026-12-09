@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">CameraManager</title>
+  <desc id="desc">Interface de capture et de suivi vidéo avec points de calibration.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#102c43"/>
+      <stop offset="1" stop-color="#286b83"/>
+    </linearGradient>
+    <linearGradient id="view" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#75b7ae"/>
+      <stop offset="1" stop-color="#223f53"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="24" fill="url(#background)"/>
+  <rect x="70" y="46" width="580" height="328" rx="18" fill="#101b26" stroke="#78d4d7" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M70 64a18 18 0 0 1 18-18h544a18 18 0 0 1 18 18v34H70z" fill="#1b2c39"/>
+  <circle cx="94" cy="70" r="6" fill="#f07870"/>
+  <circle cx="114" cy="70" r="6" fill="#efc66c"/>
+  <circle cx="134" cy="70" r="6" fill="#74c99b"/>
+  <text x="165" y="75" font-family="Arial,sans-serif" font-size="13" fill="#d5e5e9">CameraManager · Live View</text>
+  <rect x="96" y="119" width="394" height="220" rx="8" fill="url(#view)"/>
+  <circle cx="382" cy="174" r="30" fill="#efd18d" opacity=".9"/>
+  <path d="m96 292 100-93 72 62 77-82 145 121v39H96z" fill="#355f60"/>
+  <path d="m96 315 86-52 62 41 72-31 105 66H96z" fill="#233f4d"/>
+  <path d="M258 202h54v54h-54z" fill="none" stroke="#7fe1df" stroke-width="2"/>
+  <circle cx="285" cy="229" r="4" fill="#ffdf76"/>
+  <path d="M285 214v30M270 229h30" stroke="#ffdf76" stroke-width="1.5" opacity=".85"/>
+  <rect x="510" y="119" width="114" height="220" rx="8" fill="#182733"/>
+  <text x="526" y="145" font-family="Arial,sans-serif" font-size="11" fill="#9db5bf">TRACK POINTS</text>
+  <circle cx="530" cy="174" r="4" fill="#71d3c7"/><text x="543" y="178" font-family="Arial,sans-serif" font-size="11" fill="#d5e5e9">Point 01</text>
+  <circle cx="530" cy="202" r="4" fill="#f2cf72"/><text x="543" y="206" font-family="Arial,sans-serif" font-size="11" fill="#d5e5e9">Point 02</text>
+  <circle cx="530" cy="230" r="4" fill="#e78680"/><text x="543" y="234" font-family="Arial,sans-serif" font-size="11" fill="#d5e5e9">Point 03</text>
+  <path d="M526 262h82M526 274h64M526 286h72" stroke="#58717d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="112" cy="355" r="4" fill="#71d3c7"/>
+  <text x="125" y="359" font-family="Arial,sans-serif" font-size="11" fill="#9db5bf">SPINNAKER · OPENGL</text>
+  <text x="610" y="359" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#9db5bf">CALIBRATION READY</text>
+</svg>
